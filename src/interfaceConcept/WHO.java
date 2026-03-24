@@ -1,0 +1,9 @@
+package interfaceConcept;
+
+public interface WHO {
+	
+	public void covidVaccination();
+	
+	public void sendMessageToAllCountries();
+
+}
